@@ -1,0 +1,15 @@
+  .navbar-custom {
+      background-color: #1a1a2e;
+    }
+    .navbar-brand, .nav-link {
+      color: #f0f0f0 !important;
+    }
+    .nav-link:hover {
+      color: #00adb5 !important;
+    }
+    .btn-outline-light:hover {
+      background-color: #00adb5;
+      color: #fff;
+    }
+
+  
